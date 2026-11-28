@@ -73,4 +73,13 @@ Packages:
       - 'Fixed: Correctly trim long name/description for the most recently unlocked achievement'
       - 'Updated: Show year for PlayerActivities entries from previous years (requires 10.57+)'
       - 'Updated: Make the height of the PlayerActivities view editable through ThemeModifier'
-   
+  - Version: 1.71.5
+    RequiredApiVersion: 2.10.0
+    ReleaseDate: 2026-11-28
+    PackageUrl: https://github.com/kushagr-m/Helium/releases/download/1.17.5/b46f5ca0-be71-4398-b924-216c7c20efdd_1_71_5.pthm
+    Changelog:
+      - 'Hotfix: Playnite crash when switching from Details View to Grid View'
+      - 'Previously:'
+      - '- Fixed: Correctly trim long name/description for the most recently unlocked achievement'
+      - '- Updated: Show year for PlayerActivities entries from previous years (requires 10.57+)'
+      - '- Updated: Make the height of the PlayerActivities view editable through ThemeModifier'
