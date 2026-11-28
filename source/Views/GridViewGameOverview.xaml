@@ -1213,25 +1213,49 @@
                                                                             </StackPanel.Style>
                                                                             
                                                                             <!-- Latest Unlocked Achievement -->
-                                                                            <StackPanel Orientation="Horizontal">
-                                                                                <ContentControl x:Name="PlayniteAchievements_AchievementCompactLatest" Margin="-2,0,6,0"/>
-                                                                                <ContentControl Content="{PluginSettings Plugin=PlayniteAchievements, Path=LatestAchievementData}" Margin="0,0,0,0">
-                                                                                    <ContentControl.ContentTemplate>
-                                                                                        <DataTemplate>
-                                                                                            <DockPanel Margin="0,0,0,0">
-                                                                                                <StackPanel VerticalAlignment="Center">
-                                                                                                    <TextBlock Text="{Binding DisplayName}" Foreground="{DynamicResource TextBrush}"
-                                                                                                            FontSize="{DynamicResource FontSize}" TextTrimming="CharacterEllipsis" 
-                                                                                                            Margin="0,-4,0,-1"/>
-                                                                                                    <TextBlock Text="{Binding Description}" Foreground="{DynamicResource TextBrushDarker}"
-                                                                                                            FontSize="{DynamicResource FontSizeSmall}" TextTrimming="CharacterEllipsis" />
-                                                                                                </StackPanel>
-                                                                                            </DockPanel>
-                                                                                        </DataTemplate>
-                                                                                    </ContentControl.ContentTemplate>
-                                                                                </ContentControl>
-                                                                            </StackPanel>
-                                                                            
+                                                                            <Grid>
+                                                                            <Grid.ColumnDefinitions>
+                                                                                <ColumnDefinition Width="Auto"/>
+                                                                                <ColumnDefinition Width="*"/>
+                                                                            </Grid.ColumnDefinitions>
+
+                                                                            <ContentControl Grid.Column="0"
+                                                                                            x:Name="PlayniteAchievements_AchievementCompactLatest"
+                                                                                            VerticalAlignment="Top"
+                                                                                            Margin="-2,0,6,0"/>
+
+                                                                            <ContentControl Grid.Column="1"
+                                                                                            VerticalAlignment="Center"
+                                                                                            ClipToBounds="True"
+                                                                                            MaxHeight="{Binding ActualHeight, ElementName=PlayniteAchievements_AchievementCompactLatest}"
+                                                                                            Content="{PluginSettings Plugin=PlayniteAchievements, Path=LatestAchievementData}">
+                                                                                <ContentControl.ContentTemplate>
+                                                                                    <DataTemplate>
+                                                                                        <Grid VerticalAlignment="Center">
+                                                                                            <Grid.RowDefinitions>
+                                                                                                <RowDefinition Height="Auto"/>
+                                                                                                <RowDefinition Height="*"/>
+                                                                                            </Grid.RowDefinitions>
+
+                                                                                            <TextBlock Grid.Row="0"
+                                                                                                    Text="{Binding DisplayName}"
+                                                                                                    Foreground="{DynamicResource TextBrush}"
+                                                                                                    FontSize="{DynamicResource FontSize}"
+                                                                                                    TextTrimming="CharacterEllipsis"
+                                                                                                    Margin="0,-4,0,-1"/>
+
+                                                                                            <TextBlock Grid.Row="1"
+                                                                                                    Text="{Binding Description}"
+                                                                                                    Foreground="{DynamicResource TextBrushDarker}"
+                                                                                                    FontSize="{DynamicResource FontSizeSmall}"
+                                                                                                    TextWrapping="Wrap"
+                                                                                                    TextTrimming="CharacterEllipsis"/>
+                                                                                        </Grid>
+                                                                                    </DataTemplate>
+                                                                                </ContentControl.ContentTemplate>
+                                                                            </ContentControl>
+                                                                        </Grid>
+                                                                                                                                
                                                                             <!-- Other Unlocked Achievements (Mask off first achievement and fade out to the right) -->
                                                                             <ScrollViewer Margin="-2,0,0,10"
                                                                                         HorizontalScrollBarVisibility="Hidden"
