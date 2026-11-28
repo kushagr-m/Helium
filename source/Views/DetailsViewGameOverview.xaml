@@ -2,6 +2,7 @@
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
                     xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib"
                     mc:Ignorable="d">
 
     <Style TargetType="{x:Type DetailsViewGameOverview}">
@@ -875,7 +876,15 @@
                                                                                 <ControlTemplate TargetType="GroupItem">
                                                                                     <StackPanel>
                                                                                         <Label Style="{DynamicResource FeedSectionLabel}">
-                                                                                            <TextBlock Text="{Binding Name, StringFormat={}{0:MMMM d}}" />
+                                                                                            <TextBlock>
+                                                                                                <TextBlock.Text>
+                                                                                                    <MultiBinding Converter="{StaticResource MathConverter}"
+                                                                                                                ConverterParameter="($`{x:yyyy}` == $`{y:yyyy}`) ? $`{x:MMMM d}` : $`{x:MMMM d, yyyy}`">
+                                                                                                        <Binding Path="Name"/>
+                                                                                                        <Binding Source="{x:Static sys:DateTime.Today}"/>
+                                                                                                    </MultiBinding>
+                                                                                                </TextBlock.Text>
+                                                                                            </TextBlock>
                                                                                         </Label>
                                                                                         <ItemsPresenter />
                                                                                     </StackPanel>
