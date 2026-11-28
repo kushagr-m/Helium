@@ -819,7 +819,7 @@
                                                 <!-- Fade out the bottom of playeractivities -->
                                                 <ScrollViewer HorizontalScrollBarVisibility="Disabled"
                                                               VerticalScrollBarVisibility="Hidden"
-                                                              MaxHeight="400">
+                                                              MaxHeight="{DynamicResource PlayerActivitiesControlHeight}">
                                                     <ScrollViewer.Style>
                                                         <Style TargetType="ScrollViewer">
                                                             <Setter Property="OpacityMask">

@@ -18,6 +18,7 @@ Constants:
     - DetailsViewBackgroundHorizontalAlignment: 'Horizontal alignment of the background image'
     - DetailsViewAllowUseOfLogos: 'Allow use of logos (Requires Extra Metadata Loader extension)'
     - DetailsViewShowHltbDataGrid: 'Show HowLongToBeat data grid'
+    - PlayerActivitiesControlHeight(200,1800): 'Player Activities feed height (Requires PlayerActivities extension)' 
     - WebExplorerControlHeight(400,1800): 'Web view component height (Requires Web Explorer extension)'
     - "Grid View Covers"
     - GridViewCoverZoomOnHover: 'Zoom when hovered'
