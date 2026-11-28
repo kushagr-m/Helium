@@ -1,6 +1,9 @@
 AddonId: b46f5ca0-be71-4398-b924-216c7c20efdd
 Name: Helium (kkcd fork)
 Author: darklinkpower, kkcd
+ShortDescription: Theme inspired by Steam for Playnite Desktop Mode, forked to more closely align the visual styling of the theme with the official Steam client as well as make changes that better suit my use case.
+InstallerManifestUrl: https://raw.githubusercontent.com/kushagr-m/Helium/refs/heads/master/manifests/Installer_Manifest.yaml
+SourceUrl: https://github.com/kushagr-m/Helium
 Packages:
   - Version: 1.68.1
     RequiredApiVersion: 2.8.0
@@ -62,4 +65,12 @@ Packages:
     Changelog:
       - 'Updated: Completed migration from SuccessStory to Playnite Achievements.'
       - 'Updated Achievements display in GameOverview views to show the most recent unlock at the top, similar to Steam. Please make sure that Playnite Achievements is set to sort Compact Unlocked List by most recently unlocked first.'
-    
+  - Version: 1.71.4
+    RequiredApiVersion: 2.10.0
+    ReleaseDate: 2026-11-28
+    PackageUrl: https://github.com/kushagr-m/Helium/releases/download/1.17.4/b46f5ca0-be71-4398-b924-216c7c20efdd_1_71_4.pthm
+    Changelog:
+      - 'Fixed: Correctly trim long name/description for the most recently unlocked achievement'
+      - 'Updated: Show year for PlayerActivities entries from previous years (requires 10.57+)'
+      - 'Updated: Make the height of the PlayerActivities view editable through ThemeModifier'
+   
